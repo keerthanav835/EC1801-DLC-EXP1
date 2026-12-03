@@ -1,5 +1,5 @@
 # EC1801-DLC-EXP1
-### EXPERIMENT 1 
+### EXPERIMENT 1  
 ### MINIMIZATION AND IMPLEMENTATION OF BOOLEAN FUNCTION
 ## Aim
 To minimize and implement a Boolean function using logic gates and verify the functionality using Synopsys VCS and DVE.
